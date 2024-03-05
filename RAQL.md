@@ -1,4 +1,4 @@
-Welcome to the RAQL (Relational Algebra Query Language) wiki! Here you'll find all the information you need to understand and use RAQL effectively.
+Welcome to the RAQL (Real-Time Analytical Query Language) wiki! Here you'll find all the information you need to understand and use RAQL effectively.
 
 #Introduction
 RAQL is a query language designed for querying relational databases using relational algebra operations. It provides a concise and intuitive syntax for performing operations such as selection, projection, union, intersection, difference, and join on relational data.
