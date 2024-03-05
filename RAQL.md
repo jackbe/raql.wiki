@@ -1,9 +1,9 @@
 Welcome to the RAQL (Real-Time Analytical Query Language) wiki! Here you'll find all the information you need to understand and use RAQL effectively.
 
-#Introduction
+# Introduction
 RAQL is a query language designed for querying relational databases using relational algebra operations. It provides a concise and intuitive syntax for performing operations such as selection, projection, union, intersection, difference, and join on relational data.
 
-#Getting Started
+# Getting Started
 If you're new to RAQL, here are some resources to help you get started:
 
 [RAQL Syntax](https://chat.openai.com/c/Syntax.md): Learn about the syntax and basic operations supported by RAQL.
@@ -23,10 +23,10 @@ Programmatic Interface: You can integrate RAQL queries into your applications us
 Contributing
 We welcome contributions to RAQL! If you find any bugs or have suggestions for improvements, please feel free to contribute by opening an issue or submitting a pull request on the RAQL GitHub Repository.
 
-#License
+# License
 RAQL is open-source software licensed under the MIT License. See the LICENSE file for more details.
 
-#Contact
+# Contact
 If you have any questions or feedback regarding RAQL, feel free to contact us at email@example.com.
 
 Happy querying with RAQL! 🚀
